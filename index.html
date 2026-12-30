@@ -35,22 +35,20 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:35p
 <div class="tiles"><article class="tile"><span class="tileNum">01 / PERSONAL</span><h3>Names &<br>Messages</h3><p>Names, meaningful words, dates, and personal details.</p></article><article class="tile"><span class="tileNum">02 / OCCASIONS</span><h3>Events &<br>Groups</h3><p>Family gatherings, birthdays, celebrations, and matching apparel.</p></article><article class="tile"><span class="tileNum">03 / ORIGINAL</span><h3>Graphics &<br>Ideas</h3><p>Custom artwork, themes, phrases, and one-of-a-kind concepts.</p></article></div>
 </section>
 <section class="order" id="order"><div class="orderHead"><div class="eyebrow">LET'S CREATE SOMETHING</div><h2>WHAT ARE YOU<br>THINKING?</h2><p>Describe your idea in your own words. If you already have a sketch, reference image, or design, you can attach it below. We'll review your request and follow up to discuss the details.</p></div>
-<div class="formWrap"><form id="customForm">
+<div class="formWrap"><form id="customForm" action="https://formsubmit.co/Lisrey7@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New Rising Reyes design request"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <div class="formGrid">
 <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Name"></div>
 <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
 <div class="field"><label for="item">What would you like?</label><select id="item" name="item"><option>T-shirt</option><option>Hoodie</option><option>T-shirt and hoodie</option><option>Something else</option></select></div>
 <div class="field"><label for="quantity">How many?</label><input id="quantity" name="quantity" type="number" min="1" placeholder="Quantity"></div>
 <div class="field full"><label for="description">Describe your idea *</label><textarea id="description" name="description" required placeholder="Tell us about the design, words, colors, placement, occasion, or anything else you have in mind..."></textarea></div>
-<div class="field full"><label for="file">Upload inspiration (optional)</label><div class="upload"><input id="file" name="file" type="file" accept="image/*,.pdf"><p class="hint">Attach a photo, sketch, or reference design. Please only upload artwork you own or have permission to use.</p></div></div>
-<div class="field full"><button class="submit" type="submit">SEND DESIGN REQUEST</button><p class="note">This is a website preview. The request form is not connected to an email or order system yet, so submissions will not be delivered to the business.</p><p class="note" id="formStatus" role="status" style="color:#171717;font-size:13px;font-weight:800"></p></div>
+<div class="field full"><label for="file">Upload inspiration (optional)</label><div class="upload"><input id="file" name="attachment" type="file" accept="image/*,.pdf"><p class="hint">Attach a photo, sketch, or reference design. Please only upload artwork you own or have permission to use.</p></div></div>
+<div class="field full"><button class="submit" type="submit">SEND DESIGN REQUEST</button><p class="note">Your request and attachment are sent to us by email through FormSubmit. We'll use them only to respond to you. Attachments must be under 10 MB.</p></div>
 </div></form></div>
 </section>
 <section id="process"><div class="eyebrow">SIMPLE FROM START TO FINISH</div><h2 class="sectionTitle">HOW IT WORKS.</h2><div class="steps"><div class="step"><b>01 / SHARE</b><h3>Tell us your idea</h3><p>Describe what you want or upload a reference to help explain your vision.</p></div><div class="step"><b>02 / PLAN</b><h3>Let's work it out</h3><p>We'll discuss the design, garment, colors, quantity, timing, and quote before making it.</p></div><div class="step"><b>03 / CREATE</b><h3>Made for you</h3><p>Once the details are approved, your custom apparel is crafted with care.</p></div></div></section>
 <section class="about"><div class="eyebrow">RISING REYES</div><h2>NOT ONE SIZE FITS ALL.<br>YOUR IDEA IS THE START.</h2><p>Rising Reyes is about making apparel personal. Whether you have every detail figured out or just the beginning of an idea, we're here to help shape it into something that's yours.</p></section>
 </main>
 <footer><a class="logo" href="#home">RISING REYES®</a><small>Custom ideas. Personal creations. Made with care.</small><a href="#order">START A REQUEST ↑</a></footer>
-<script>
-document.getElementById('customForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formStatus').textContent='Your request has not been sent. This preview form is not connected to the business yet.';});
-</script>
 </body></html>
